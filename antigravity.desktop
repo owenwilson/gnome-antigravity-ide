@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=antigravity
+Exec=/usr/sbin/antigravity
+Icon=/opt/antigravity/antigravity-ico/antigravity-icon.ico
+Terminal=false
+Categories=Utility;TextEditor;Development;IDE;
+MimeType=x-scheme-handler/kiro;
+Keywords=antigravity;
